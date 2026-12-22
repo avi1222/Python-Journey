@@ -35,7 +35,7 @@ print(round(3.7))
 print(floor(3.7))
 print(ceil(3.7))
 print(sqrt(36))
-print(3 ** 4)
+print(3 ** 4) # 3 to the power of 4
 print(2 + 3)
 # print(2 - 3)
 # print(2 * 3)
@@ -43,3 +43,7 @@ print(2 + 3)
 # print(2 ** 3)
 # print(2 % 3)
 # print(2 // 3)
+
+# Input from user
+name = input("Ennter your name: ")
+print("Hello " + name + "!")
