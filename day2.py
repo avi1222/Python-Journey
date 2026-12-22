@@ -24,4 +24,11 @@ print(my_name.islower())
 print(my_name.isupper())
 print(my_name.upper().isupper())
 
-# 
+# Numbers
+print(2 + 3)
+# print(2 - 3)
+# print(2 * 3)
+# print(2 / 3)
+# print(2 ** 3)
+# print(2 % 3)
+# print(2 // 3)
