@@ -83,3 +83,5 @@
 # friends.clear()
 # print(friends)
 # friends2 = friends.copy()
+# friends2.insert(1, "Kelly")
+# print(friends2)
