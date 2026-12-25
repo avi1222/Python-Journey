@@ -44,6 +44,8 @@
 #     print("Result: ", result)
 
 # weekdays
+# syntax: dictionary_name = {key1: value1, key2: value2, ...}
+# syntax: dictionary_name.get(key, default_value)
 weekdays = {
     1: "Monday",
     2: "Tuesday",
@@ -55,4 +57,4 @@ weekdays = {
 }
 print("Weekdays:")
 
-print(weekdays.get(1))
+print(weekdays.get(1, "Invalid day/key")) 
