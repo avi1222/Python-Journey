@@ -86,9 +86,20 @@
 # for friend in range(len(friends)):
 #     print(friends[friend])
 
-def to_pow(base,expo):
-    result = 1
-    for i in range(expo):
-        result *= base
-    return result
-print(to_pow(2,3))
+# def to_pow(base,expo):
+#     result = 1
+#     for i in range(expo):
+#         result *= base
+#     return result
+# print(to_pow(2,3))
+number_grid = [
+    [1,2,3],
+    [4,5,6],
+    [7,8,9],
+    [0]
+]
+
+print(number_grid[0][0]) #Output: 1
+print(number_grid[1][2]) #Output: 6
+print(number_grid[2][1]) #Output: 8
+print(number_grid[3][0]) #Output: 0
