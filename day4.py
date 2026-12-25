@@ -59,19 +59,29 @@
 
 # print(weekdays.get(1, "Invalid day/key")) 
 
-secret_number = 7
-guess = int(input("Guess the secret number (between 1 and 10): "))
-guess_count = 0
-guess_limit = 3
-out_of_guesses = False
-while secret_number != guess and not out_of_guesses:
-    if guess_count < guess_limit:
-        guess = int(input("Guess the secret number (between 1 and 10): "))
-        guess_count += 1
-    else:
-        out_of_guesses = True
+# secret_number = 7
+# guess = int(input("Guess the secret number (between 1 and 10): "))
+# guess_count = 0
+# guess_limit = 3
+# out_of_guesses = False
+# while secret_number != guess and not out_of_guesses:
+#     if guess_count < guess_limit:
+#         guess = int(input("Guess the secret number (between 1 and 10): "))
+#         guess_count += 1
+#     else:
+#         out_of_guesses = True
 
-if not out_of_guesses:
-    print("Congratulations! You guessed the secret number.")
-else:
-    print("Sorry, you're out of guesses.")
+# if not out_of_guesses:
+#     print("Congratulations! You guessed the secret number.")
+# else:
+#     print("Sorry, you're out of guesses.")
+
+friends = ["Alice", "Bob", "Charlie", "David"]
+for num in range(1,5):
+    print(num)
+
+for friend in friends:
+    print(friend)
+
+for friend in range(len(friends)):
+    print(friends[friend])
