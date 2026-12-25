@@ -1,20 +1,57 @@
-# if else
-is_adult = True
-is_man = True
-if is_adult and is_man:
-    print("You are an adult male.")
-elif is_adult and not is_man:
-    print("You are an adult female.")
-else:
-    print("You are not an adult nor a male.")
+# # if else
+# is_adult = True
+# is_man = True
+# if is_adult and is_man:
+#     print("You are an adult male.")
+# elif is_adult and not is_man:
+#     print("You are an adult female.")
+# else:
+#     print("You are not an adult nor a male.")
 
-def max(a,b,c):
-    if a>=b and a>=c:
-        return a
-    elif b>=a and b>=c:
-        return b
-    else:
-        return c
+# def max(a,b,c):
+#     if a>=b and a>=c:
+#         return a
+#     elif b>=a and b>=c:
+#         return b
+#     else:
+#         return c
 
-max_value = max(2,4,5)
-print("The maximum value is:", max_value)
+# max_value = max(2,4,5)
+# print("The maximum value is:", max_value)
+
+# def calculator(a,b,op):
+#     if op == "+" or op == "1":
+#         return a+b
+#     elif op == "-" or op == "2":
+#         return a-b
+#     elif op == "*":
+#         return a*b
+#     elif op == "/" or op == "4":
+#         if b != 0:
+#             return a/b
+#         else:
+#             return "Error: Division by zero"
+#     elif op == "5":
+#         return "Exiting the calculator."
+#     else:
+#         return "Error: Invalid operator"
+
+# while True:
+#     a = float(input("Enter first number: "))
+#     b = float(input("Enter second number: "))
+#     operator = input("Enter operator (+, -, *, /): or 1 for addition, 2 for subtraction, 3 for multiplication, 4 for division, 5 to exit: ")
+#     result = calculator(a, b, operator)
+#     print("Result: ", result)
+
+# weekdays
+weekdays = {
+    1: "Monday",
+    2: "Tuesday",
+    3: "Wednesday",
+    4: "Thursday",
+    5: "Friday",
+    6: "Saturday",
+    7: "Sunday"
+}
+print("Weekdays:")
+print(weekdays.get(1))
