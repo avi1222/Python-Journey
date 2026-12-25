@@ -43,18 +43,35 @@
 #     result = calculator(a, b, operator)
 #     print("Result: ", result)
 
-# weekdays
-# syntax: dictionary_name = {key1: value1, key2: value2, ...}
-# syntax: dictionary_name.get(key, default_value)
-weekdays = {
-    1: "Monday",
-    2: "Tuesday",
-    3: "Wednesday",
-    4: "Thursday",
-    5: "Friday",
-    6: "Saturday",
-    7: "Sunday"
-}
-print("Weekdays:")
+# # weekdays
+# # syntax: dictionary_name = {key1: value1, key2: value2, ...}
+# # syntax: dictionary_name.get(key, default_value)
+# weekdays = {
+#     1: "Monday",
+#     2: "Tuesday",
+#     3: "Wednesday",
+#     4: "Thursday",
+#     5: "Friday",
+#     6: "Saturday",
+#     7: "Sunday"
+# }
+# print("Weekdays:")
 
-print(weekdays.get(1, "Invalid day/key")) 
+# print(weekdays.get(1, "Invalid day/key")) 
+
+secret_number = 7
+guess = int(input("Guess the secret number (between 1 and 10): "))
+guess_count = 0
+guess_limit = 3
+out_of_guesses = False
+while secret_number != guess and not out_of_guesses:
+    if guess_count < guess_limit:
+        guess = int(input("Guess the secret number (between 1 and 10): "))
+        guess_count += 1
+    else:
+        out_of_guesses = True
+
+if not out_of_guesses:
+    print("Congratulations! You guessed the secret number.")
+else:
+    print("Sorry, you're out of guesses.")
