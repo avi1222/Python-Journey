@@ -54,4 +54,5 @@ weekdays = {
     7: "Sunday"
 }
 print("Weekdays:")
+
 print(weekdays.get(1))
