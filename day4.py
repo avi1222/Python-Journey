@@ -76,12 +76,19 @@
 # else:
 #     print("Sorry, you're out of guesses.")
 
-friends = ["Alice", "Bob", "Charlie", "David"]
-for num in range(1,5):
-    print(num)
+# friends = ["Alice", "Bob", "Charlie", "David"]
+# for num in range(1,5):
+#     print(num)
 
-for friend in friends:
-    print(friend)
+# for friend in friends:
+#     print(friend)
 
-for friend in range(len(friends)):
-    print(friends[friend])
+# for friend in range(len(friends)):
+#     print(friends[friend])
+
+def to_pow(base,expo):
+    result = 1
+    for i in range(expo):
+        result *= base
+    return result
+print(to_pow(2,3))
