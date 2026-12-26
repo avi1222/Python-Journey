@@ -103,3 +103,7 @@ print(number_grid[0][0]) #Output: 1
 print(number_grid[1][2]) #Output: 6
 print(number_grid[2][1]) #Output: 8
 print(number_grid[3][0]) #Output: 0
+
+for row in number_grid:
+    for col in row:
+        print(col)
