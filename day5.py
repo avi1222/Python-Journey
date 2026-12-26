@@ -17,7 +17,10 @@
 
 # Try and except
 try:
+    val = 10/0
     num = int(input("Enter a number: "))
     print(num)
+except ZeroDivisionError as er:
+    print(er)
 except:
     print("Invalid Input")
