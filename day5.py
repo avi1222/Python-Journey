@@ -5,7 +5,10 @@ def translate(phrase):
     translation =""
     for letter in phrase:
         if letter in "AEIOUaeiou":
-            translation = translation + "v"
+            if letter.isupper():
+                translation = translation + "V"
+            else:
+                translation = translation + "v"
         else:
             translation = translation + letter
     return translation
