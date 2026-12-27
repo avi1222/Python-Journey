@@ -39,3 +39,6 @@
 employee_file = open("doc.txt","a")
 employee_file.write("Tony - Engineer")
 employee_file.close()
+
+# Wrirte function writes the file from scratch
+#Can make new file with it

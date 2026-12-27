@@ -1,3 +1,4 @@
 Jim - Salesman
 kim - manager
-yung - AssistantTony - EngineerTony - Engineer
+yung - Assistant
+Tony - Engineer
