@@ -1,5 +1,7 @@
 from chef import chef
+from ChieneseChef import ChineseChef
 
-mychef = chef()
+mychef = ChineseChef()
 
 mychef.chicken()
+mychef.makes_FriedRice()
