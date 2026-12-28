@@ -1,4 +1,5 @@
 from chef import chef
 
+mychef = chef()
 
-print(chef.chicken())
+mychef.chicken()
