@@ -1,5 +1,6 @@
 import asyncio
 
+###### Example 1 ######
 async def video_creation():
     print("1. Paste prompt in antigravity and enter")
     await asyncio.sleep(3)
@@ -18,6 +19,8 @@ async def work_start():
 asyncio.run(work_start())
 
 
+
+###### Example 2 ######
 
 
 # 1. Define pause-able functions with 'async def'
