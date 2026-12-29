@@ -13,7 +13,12 @@
 # square = lambda x: "Cube is " + str(x*x*x)
 # print(square(int(input("Enter a number: "))))
 
-####### Format Method #######
+####### JOIN Method #######
 a = ["Avi", "Vilas", "Shinde"]
 final = "-".join(a)
 print(final)
+
+####### FORMAT Method #######
+
+info = "My name is {} and I am {} years old".format("Avi","19")
+print(info)
