@@ -1,4 +1,4 @@
-
+####### Lambda func #######
 ### General method ###
 
 # def square(num):
@@ -10,5 +10,10 @@
 
 ### Lamda Functions ###
 
-square = lambda x: "Cube is " + str(x*x*x)
-print(square(int(input("Enter a number: "))))
+# square = lambda x: "Cube is " + str(x*x*x)
+# print(square(int(input("Enter a number: "))))
+
+####### Format Method #######
+a = ["Avi", "Vilas", "Shinde"]
+final = "-".join(a)
+print(final)
