@@ -1,3 +1,4 @@
+from functools import reduce
 ####### Lambda func #######
 ### General method ###
 
@@ -28,17 +29,23 @@
 #map
 l = [1,2,3,4,5,6,7,8]
 
-square = lambda x: x*x
+# square = lambda x: x*x
 
-sqList = map(square,l)
-print(list(sqList))
-for value in sqList: print(value) #Alternate
+# sqList = map(square,l)
+# print(list(sqList))
+# for value in sqList: print(value) #Alternate
 
-#filter
-def even(n):
-    if n%2 == 0:
-        return True
-    return False
+# #filter
+# def even(n):
+#     if n%2 == 0:
+#         return True
+#     return False
 
-even_nums = filter(even,l)
-print(list(even_nums))
+# even_nums = filter(even,l)
+# print(list(even_nums))
+
+
+####### REDUCE FUNCTIONS Method #######
+sum = lambda a,b: a+b
+sum_nxt = reduce(sum,l)
+print(sum_nxt)
